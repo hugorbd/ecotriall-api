@@ -5,13 +5,13 @@ def main():
     modelo = YOLO(r"D:\projeto\eco-triagem\runs\deteccao_v2\weights\best.pt")
 
     modelo.train(
-        data=r"D:\projeto\eco-triagem\dataset-garrafa\data.yaml",
-        epochs=50,
+        data=r"D:\projeto\eco-triagem\dataset-garrafa-v2\data.yaml",
+        epochs=60,
         imgsz=640,
         batch=8,
         patience=20,
         project=r"D:\projeto\eco-triagem\runs",
-        name="garrafa_v1",
+        name="garrafa_v2",
     )
 
 
